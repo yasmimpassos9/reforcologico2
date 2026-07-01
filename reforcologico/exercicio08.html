@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Ajuda (FAQ)</title>
+
+    <style>
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#e9ecef;
+            padding:20px;
+        }
+
+        /* Container padrão */
+
+        .container{
+            width:99%;
+            min-height:95vh;
+            margin:auto;
+            background:#fff;
+            padding:80px;
+            border-radius:18px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#0d3b66;
+            font-size:60px;
+            margin-bottom:40px;
+        }
+
+        /* Menu Fixo */
+
+        nav{
+            position:sticky;
+            top:0;
+            z-index:1000;
+            background:#0d3b66;
+            padding:25px;
+            border-radius:15px;
+            margin-bottom:50px;
+        }
+
+        nav h2{
+            color:white;
+            font-size:34px;
+            margin-bottom:20px;
+            text-align:center;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            gap:40px;
+            flex-wrap:wrap;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-size:24px;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#ffd166;
+        }
+
+        section{
+            background:#f8f9fa;
+            padding:45px;
+            margin-top:40px;
+            border-radius:15px;
+            border-left:10px solid #2a9d8f;
+        }
+
+        section h2{
+            color:#0d3b66;
+            font-size:42px;
+            margin-bottom:25px;
+        }
+
+        section p{
+            font-size:28px;
+            color:#444;
+            line-height:2;
+            text-align:justify;
+            margin-bottom:25px;
+        }
+
+        strong{
+            color:#2a9d8f;
+        }
+
+        .voltar{
+            display:inline-block;
+            margin-top:15px;
+            background:#0d3b66;
+            color:white;
+            text-decoration:none;
+            padding:15px 30px;
+            border-radius:10px;
+            font-size:22px;
+            transition:.3s;
+        }
+
+        .voltar:hover{
+            background:#2a9d8f;
+        }
+
+        @media(max-width:900px){
+
+            .container{
+                padding:35px;
+            }
+
+            h1{
+                font-size:40px;
+            }
+
+            nav ul{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav a{
+                font-size:20px;
+            }
+
+            section h2{
+                font-size:30px;
+            }
+
+            section p{
+                font-size:20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 id="topo">Central de Ajuda</h1>
+
+    <nav>
+
+        <h2>Sumário Rápido (FAQ)</h2>
+
+        <ul>
+            <li><a href="#pergunta1">Alterar Senha</a></li>
+            <li><a href="#pergunta2">Formas de Pagamento</a></li>
+            <li><a href="#pergunta3">Suporte</a></li>
+        </ul>
+
+    </nav>
+
+    <section id="pergunta1">
+
+        <h2>Como alterar minha senha?</h2>
+
+        <p>
+            Para alterar sua senha, acesse o menu de configurações da sua conta clicando no perfil do usuário. Em seguida, selecione <strong>Segurança e Privacidade</strong>, clique em <strong>Alterar Senha</strong> e siga as instruções exibidas. Caso não receba o e-mail de confirmação, verifique a pasta de spam.
+        </p>
+
+        <a class="voltar" href="#topo">
+            ↑ Voltar ao topo
+        </a>
+
+    </section>
+
+    <section id="pergunta2">
+
+        <h2>Quais as formas de pagamento aceitas?</h2>
+
+        <p>
+            Aceitamos cartões de crédito, débito, PIX, boleto bancário, PayPal e Mercado Pago. Empresas também podem efetuar pagamentos por transferência bancária mediante emissão de nota fiscal.
+        </p>
+
+        <a class="voltar" href="#topo">
+            ↑ Voltar ao topo
+        </a>
+
+    </section>
+
+    <section id="pergunta3">
+
+        <h2>Como entrar em contato com o suporte?</h2>
+
+        <p>
+            O suporte está disponível 24 horas por dia através do chat da plataforma, e-mail e telefone exclusivo para clientes dos planos Professional e Enterprise. O retorno ocorre em poucas horas, garantindo atendimento rápido e eficiente.
+        </p>
+
+        <a class="voltar" href="#topo">
+            ↑ Voltar ao topo
+        </a>
+
+    </section>
+
+</div>
+
+</body>
+
+</html>

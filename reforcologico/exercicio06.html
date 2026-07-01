@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treinamento de Integração 2026</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#e9ecef;
+            padding:25px;
+        }
+
+        /* Container padrão */
+        .container{
+            width:98%;
+            min-height:90vh;
+            margin:auto;
+            background:#fff;
+            padding:70px;
+            border-radius:18px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#0d3b66;
+            font-size:52px;
+            margin-bottom:20px;
+        }
+
+        .subtitulo{
+            text-align:center;
+            font-size:28px;
+            color:#555;
+            margin-bottom:50px;
+        }
+
+        /* Área da mídia */
+        .midia{
+            max-width:1000px;
+            margin:0 auto;
+            background:#1f2937;
+            padding:40px;
+            border-radius:15px;
+            box-shadow:0 8px 20px rgba(0,0,0,.3);
+            text-align:center;
+        }
+
+        .midia h2{
+            color:white;
+            font-size:34px;
+            margin-bottom:20px;
+            margin-top:20px;
+        }
+
+        .midia p{
+            color:#ddd;
+            font-size:22px;
+            margin-bottom:20px;
+        }
+
+        video{
+            width:100%;
+            border-radius:12px;
+            margin-bottom:35px;
+        }
+
+        audio{
+            width:100%;
+            margin-bottom:35px;
+        }
+
+        /* Botão de download */
+        .botao{
+            display:inline-block;
+            background:#0d6efd;
+            color:white;
+            text-decoration:none;
+            padding:18px 35px;
+            font-size:24px;
+            font-weight:bold;
+            border-radius:10px;
+            transition:.3s;
+        }
+
+        .botao:hover{
+            background:#198754;
+            transform:translateY(-3px);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Central de Treinamento</h1>
+
+    <p class="subtitulo">
+        Bem-vindo ao portal de treinamento interno da empresa.
+    </p>
+
+    <div class="midia">
+
+        <h2>Palestra de Integração</h2>
+
+        <video controls>
+            <source src="https://ava.sesisenai.org.br/pluginfile.php/2077746/mod_resource/content/1/Video.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos.
+        </video>
+
+        <h2>Áudio Descrição</h2>
+
+        <p>
+            Versão em áudio com audiodescrição para colaboradores com deficiência visual.
+        </p>
+
+        <audio controls>
+            <source src="https://ava.sesisenai.org.br/pluginfile.php/2077536/mod_resource/content/1/Video%20Ex%2006.mp3" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+        </audio>
+
+        <h2>Material de Apoio</h2>
+
+        <a href="slides-treinamento-2026.pdf" download class="botao">
+            ⬇ Baixar os Slides em PDF
+        </a>
+
+    </div>
+
+</div>
+
+</body> 
+
+</html>

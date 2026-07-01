@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precificação de Planos</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#031d3f;
+            padding:25px;
+        }
+        .container{
+            width:98%;
+            min-height:90vh;
+            margin:auto;
+            background:#fdfafb;
+            padding:70px;
+            border-radius:18px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#041b30;
+            font-size:52px;
+            margin-bottom:20px;
+        }
+
+        .subtitulo{
+            text-align:center;
+            font-size:28px;
+            color:#555;
+            margin-bottom:50px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            font-size:26px;
+            text-align:center;
+        }
+
+        thead{
+            background:#0d3b66;
+            color:white;
+        }
+
+        th, td{
+            padding:25px;
+        }
+
+        tbody tr:nth-child(even){
+            background:#e99dba;
+        }
+
+        tbody tr:nth-child(odd){
+            background:#c784a8;
+        }
+
+        .profissional{
+            background:#bcbdf3 !important;
+            font-weight:bold;
+            color:#0d3b66;
+            border-left:8px solid #0a0363;
+        }
+
+        tbody tr:hover{
+            background:#dbeafe;
+            transition:.3s;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Precificação de Planos</h1>
+
+    <p class="subtitulo">
+        Escolha o plano ideal para armazenar seus arquivos na nuvem.
+    </p>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Plano</th>
+                <th>Espaço em Nuvem</th>
+                <th>Preço</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Básico</td>
+                <td>10 GB</td>
+                <td>Grátis</td>
+            </tr>
+
+            <tr class="profissional">
+                <td>⭐ Professional</td>
+                <td>100 GB</td>
+                <td>R$ 49/mês</td>
+            </tr>
+
+            <tr>
+                <td>Enterprise</td>
+                <td>1 TB</td>
+                <td>R$ 199/mês</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+
+</html>

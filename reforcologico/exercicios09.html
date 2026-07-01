@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Candidatura</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#e9ecef;
+            padding:20px;
+        }
+
+        /* Container padrão */
+
+        .container{
+            width:99%;
+            min-height:95vh;
+            margin:auto;
+            background:#fff;
+            padding:80px;
+            border-radius:18px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#0d3b66;
+            font-size:60px;
+            margin-bottom:60px;
+        }
+
+        form{
+            width:100%;
+        }
+
+        /* Fieldset moderno */
+
+        fieldset{
+            border:none;
+            border-top:4px solid #2a9d8f;
+            margin-bottom:45px;
+            padding:40px;
+            background:#f8f9fa;
+            border-radius:15px;
+            box-shadow:0 4px 12px rgba(0,0,0,.08);
+        }
+
+        /* Legend personalizada */
+
+        legend{
+            font-size:34px;
+            font-weight:bold;
+            color:#0d3b66;
+            padding:0 15px;
+        }
+
+        label{
+            display:block;
+            margin-top:25px;
+            margin-bottom:12px;
+            font-size:28px;
+            font-weight:bold;
+            color:#333;
+        }
+
+        input,
+        select{
+
+            width:100%;
+            padding:18px;
+            font-size:24px;
+            border:2px solid #ccc;
+            border-radius:12px;
+            outline:none;
+            transition:.3s;
+            background:white;
+
+        }
+
+        input:focus,
+        select:focus{
+
+            border-color:#2a9d8f;
+            box-shadow:0 0 10px rgba(42,157,143,.4);
+
+        }
+
+        /* Campos obrigatórios */
+
+        input:required,
+        select:required{
+
+            border-left:6px solid #f4b400;
+
+        }
+
+        /* Campo obrigatório inválido */
+
+        input:required:invalid,
+        select:required:invalid{
+
+            border-color:#dc3545;
+            background:#fff5f5;
+
+        }
+
+        button{
+
+            width:100%;
+            padding:22px;
+            font-size:30px;
+            font-weight:bold;
+            color:white;
+            background:#0d3b66;
+            border:none;
+            border-radius:12px;
+            cursor:pointer;
+            transition:.3s;
+
+        }
+
+        button:hover{
+
+            background:#2a9d8f;
+            transform:translateY(-3px);
+
+        }
+
+        @media(max-width:900px){
+
+            .container{
+
+                padding:35px;
+
+            }
+
+            h1{
+
+                font-size:42px;
+
+            }
+
+            legend{
+
+                font-size:26px;
+
+            }
+
+            label{
+
+                font-size:22px;
+
+            }
+
+            input,
+            select{
+
+                font-size:20px;
+
+            }
+
+            button{
+
+                font-size:24px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Formulário de Candidatura</h1>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Informações Pessoais</legend>
+
+            <label for="nome">Nome Completo</label>
+            <input type="text"
+                   id="nome"
+                   placeholder="Campo obrigatório"
+                   required>
+
+            <label for="data">Data de Nascimento</label>
+            <input type="date"
+                   id="data"
+                   required>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Dados Profissionais</legend>
+
+            <label for="escolaridade">Escolaridade</label>
+
+            <select id="escolaridade" required>
+
+                <option value="">Selecione uma opção</option>
+                <option>Ensino Fundamental</option>
+                <option>Ensino Médio</option>
+                <option>Ensino Técnico</option>
+                <option>Ensino Superior</option>
+                <option>Pós-graduação</option>
+                <option>Mestrado</option>
+                <option>Doutorado</option>
+
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Credenciais de Acesso</legend>
+
+            <label for="senha">
+                Senha (mínimo 8 caracteres)
+            </label>
+
+            <input
+                type="password"
+                id="senha"
+                minlength="8"
+                placeholder="Crie uma senha segura"
+                required>
+
+        </fieldset>
+
+        <button type="submit">
+            Concluir Cadastro
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>

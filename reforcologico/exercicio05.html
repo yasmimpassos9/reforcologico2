@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Formulário</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#e9ecef;
+            padding:25px;
+        }
+
+        /* Container padrão */
+        .container{
+            width:98%;
+            min-height:90vh;
+            margin:auto;
+            background:#fff;
+            padding:70px;
+            border-radius:18px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#0d3b66;
+            font-size:52px;
+            margin-bottom:20px;
+        }
+
+        .subtitulo{
+            text-align:center;
+            font-size:28px;
+            color:#555;
+            margin-bottom:50px;
+        }
+
+        form{
+            width:100%;
+        }
+
+        label{
+            display:block;
+            font-size:28px;
+            font-weight:bold;
+            color:#0d3b66;
+            margin-bottom:12px;
+            margin-top:25px;
+        }
+
+        input,
+        select{
+            width:100%;
+            padding:18px;
+            font-size:24px;
+            border:2px solid #ccc;
+            border-radius:12px;
+            outline:none;
+            transition:0.3s;
+            background:#fafafa;
+        }
+
+        input:focus,
+        select:focus{
+            border-color:#2a9d8f;
+            box-shadow:0 0 10px rgba(42,157,143,.5);
+            background:#fff;
+        }
+
+        button{
+            width:100%;
+            margin-top:40px;
+            padding:20px;
+            font-size:28px;
+            font-weight:bold;
+            color:white;
+            background:#0d3b66;
+            border:none;
+            border-radius:12px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#2a9d8f;
+            transform:translateY(-3px);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Landing Page - Formulário</h1>
+
+    <p class="subtitulo">
+        Preencha seus dados para receber novidades e conteúdos exclusivos.
+    </p>
+
+    <form action="#" method="post">
+
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+        <label for="area">Área de Interesse</label>
+        <select id="area" name="area">
+            <option value="">Selecione uma opção</option>
+            <option value="frontend">Front-End</option>
+            <option value="backend">Back-End</option>
+            <option value="infra">Infraestrutura</option>
+        </select>
+
+        <button type="submit">
+            Enviar Cadastro
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>

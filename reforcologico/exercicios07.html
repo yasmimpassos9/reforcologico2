@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Notícias</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#e9ecef;
+            padding:20px;
+        }
+
+        /* Container Padrão */
+        .container{
+            width:99%;
+            min-height:95vh;
+            margin:auto;
+            background:#fff;
+            padding:80px;
+            border-radius:18px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        }
+
+        /* Cabeçalho */
+
+        header{
+            background:#0d3b66;
+            color:white;
+            padding:45px;
+            border-radius:15px;
+            margin-bottom:40px;
+        }
+
+        header h1{
+            font-size:60px;
+            margin-bottom:25px;
+            text-align:center;
+        }
+
+        nav{
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-size:28px;
+            font-weight:bold;
+            margin:0 18px;
+        }
+
+        nav a:hover{
+            color:#ffd166;
+        }
+
+        /* Layout Principal */
+
+        .conteudo{
+            display:grid;
+            grid-template-columns:3fr 1fr;
+            gap:40px;
+            margin-bottom:40px;
+        }
+
+        /* Conteúdo */
+
+        article{
+            background:#f8f9fa;
+            padding:45px;
+            border-radius:15px;
+            border-left:10px solid #2a9d8f;
+        }
+
+        article h2{
+            color:#0d3b66;
+            font-size:44px;
+            margin-bottom:20px;
+        }
+
+        article time{
+            color:#2a9d8f;
+            font-weight:bold;
+        }
+
+        article p{
+            font-size:28px;
+            color:#444;
+            text-align:justify;
+            line-height:2;
+            margin-bottom:25px;
+        }
+
+        /* Barra lateral */
+
+        aside{
+            background:#eef6ff;
+            padding:40px;
+            border-radius:15px;
+            border-left:10px solid #0d3b66;
+        }
+
+        aside h3{
+            color:#0d3b66;
+            font-size:36px;
+            margin-bottom:25px;
+        }
+
+        aside ul{
+            margin-left:30px;
+        }
+
+        aside li{
+            font-size:24px;
+            margin-bottom:25px;
+        }
+
+        aside a{
+            color:#0d3b66;
+            text-decoration:none;
+        }
+
+        aside a:hover{
+            color:#2a9d8f;
+        }
+
+        /* Rodapé */
+
+        footer{
+            background:#0d3b66;
+            color:white;
+            text-align:center;
+            padding:35px;
+            border-radius:15px;
+        }
+
+        footer a{
+            color:white;
+            text-decoration:none;
+            font-size:24px;
+            margin:0 10px;
+        }
+
+        footer a:hover{
+            color:#ffd166;
+        }
+
+        /* Responsivo */
+
+        @media(max-width:900px){
+
+            .container{
+                padding:35px;
+            }
+
+            .conteudo{
+                grid-template-columns:1fr;
+            }
+
+            header h1{
+                font-size:40px;
+            }
+
+            nav a{
+                display:block;
+                margin:12px 0;
+                font-size:22px;
+            }
+
+            article h2{
+                font-size:32px;
+            }
+
+            article p{
+                font-size:20px;
+            }
+
+            aside h3{
+                font-size:28px;
+            }
+
+            aside li{
+                font-size:20px;
+            }
+
+            footer a{
+                display:block;
+                margin:10px 0;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>Portal de Notícias sobre Tecnologia</h1>
+
+        <nav>
+            <a href="#">Principal</a>
+            <a href="#">Artigos</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+
+    </header>
+
+    <div class="conteudo">
+
+        <main>
+
+            <article>
+
+                <h2>O Futuro do Desenvolvimento Web em 2026</h2>
+
+                <p>
+                    Publicado em:
+                    <time datetime="2026-06-24">24 de junho de 2026</time>
+                </p>
+
+                <p>
+                    O desenvolvimento web nunca esteve tão dinâmico. A ascensão de frameworks baseados em componentes, a popularização dos Web Components nativos e o avanço das ferramentas de build tornaram a produção de interfaces modernas mais acessível e, ao mesmo tempo, mais complexa do que nunca.
+                </p>
+
+                <p>
+                    Em 2026, os desenvolvedores front-end precisam dominar HTML, CSS, JavaScript, acessibilidade, performance, SEO semântico e arquiteturas modernas para entregar aplicações rápidas e eficientes.
+                </p>
+
+                <p>
+                    A integração da Inteligência Artificial aos ambientes de desenvolvimento também revolucionou a produtividade, permitindo que os profissionais concentrem seus esforços na criatividade e na experiência do usuário.
+                </p>
+
+            </article>
+
+        </main>
+
+        <aside>
+
+            <h3>Leituras Relacionadas</h3>
+
+            <ul>
+                <li>
+                    <a href="#">
+                        Como o View Transitions API está mudando a navegação na Web
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        Acessibilidade em 2026: novidades do WCAG 2.2
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        Tendências de CSS Grid e Flexbox para aplicações modernas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        Como melhorar o SEO utilizando HTML semântico
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+    </div>
+
+    <footer>
+
+        <p>
+            <a href="#">Política de Privacidade</a> |
+            <a href="#">Termos de Uso</a>
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+
+</html>
